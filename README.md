@@ -31,3 +31,4 @@ Each project includes:
 4. Commit often and push to GitHub.
 
 This repo is meant to grow as you learn. Start simple, then iterate.
+# wesley-ai-engineering
